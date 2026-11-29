@@ -30,18 +30,18 @@
 /* Plan : blanc cassé neutre + bleu-gris sobre, display Frank Ruhl Libre (latin + hébreu), corps Assistant.
    Mise en page : en-tête avec recherche, filtres par thème, liste d'articles ; chaque article et outil a son ancre #nom. */
 :root{
-  --bg:#f7f7f5; --surface:#ffffff; --ink:#1f2328; --muted:#5d636b;
-  --accent:#3b5b7a; --accent-soft:#eaeff4; --gold:#7d6a45; --line:#e3e4e1;
+  --bg:#f6f6f5; --surface:#ffffff; --ink:#1b1f1f; --muted:#5e6565;
+  --accent:#0e4644; --accent-soft:#edf2f1; --gold:#a4772f; --line:#e3e5e4;
   --display:"Frank Ruhl Libre","Times New Roman",serif;
   --body:"Assistant","Segoe UI",Arial,sans-serif;
   color-scheme:light;
 }
 @media (prefers-color-scheme:dark){:root:not([data-theme="light"]){
-  --bg:#16181b; --surface:#1d2024; --ink:#e4e5e2; --muted:#a2a6ab;
-  --accent:#9db6cf; --accent-soft:#252d36; --gold:#c4ad7d; --line:#2e3237; color-scheme:dark;}}
+  --bg:#111515; --surface:#181e1e; --ink:#e5e7e6; --muted:#a3aaa9;
+  --accent:#e2b671; --accent-soft:#1e2a29; --gold:#e8b973; --line:#293231; color-scheme:dark;}}
 :root[data-theme="dark"]{
-  --bg:#16181b; --surface:#1d2024; --ink:#e4e5e2; --muted:#a2a6ab;
-  --accent:#9db6cf; --accent-soft:#252d36; --gold:#c4ad7d; --line:#2e3237; color-scheme:dark;}
+  --bg:#111515; --surface:#181e1e; --ink:#e5e7e6; --muted:#a3aaa9;
+  --accent:#e2b671; --accent-soft:#1e2a29; --gold:#e8b973; --line:#293231; color-scheme:dark;}
 *{box-sizing:border-box}
 html,body{margin:0}
 body{background:var(--bg);color:var(--ink);font-family:var(--body);font-size:18px;line-height:1.6}
@@ -58,8 +58,8 @@ nav.main{display:flex;gap:6px;flex-wrap:wrap}
 nav.main a{text-decoration:none;color:var(--ink);padding:6px 12px;border-radius:6px;font-weight:600;font-size:16px}
 nav.main a:hover,nav.main a.on{background:var(--accent-soft);color:var(--accent)}
 .free{background:var(--accent);color:#fff;padding:10px 0;font-size:15px}
-:root[data-theme="dark"] .free{color:#10141c}
-@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .free{color:#10141c}}
+:root[data-theme="dark"] .free{background:#0e4644;color:#e5e7e6}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .free{background:#0e4644;color:#e5e7e6}}
 .searchbar{padding:28px 0 8px}
 .searchbar label{display:block;font-family:var(--display);font-size:24px;margin-bottom:10px;text-wrap:balance}
 .searchbar input{width:100%;font:inherit;font-size:19px;padding:14px 16px;border:2px solid var(--line);border-radius:10px;background:var(--surface);color:var(--ink)}
