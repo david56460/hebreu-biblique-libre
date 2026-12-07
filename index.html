@@ -114,6 +114,7 @@ td.num{font-variant-numeric:tabular-nums}
 .quiz input{font:inherit;padding:8px 12px;border:2px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);width:160px}
 .copyright{margin-top:34px;padding-top:16px;border-top:1px solid var(--line);font-size:14px;line-height:1.5;color:var(--muted)}
 .copyright p{margin:0 0 8px;max-width:none}
+.copyright .partage{color:var(--ink);background:var(--accent-soft);border-left:4px solid var(--gold);border-radius:8px;padding:10px 14px}
 /* Protection contre la copie */
 body.protect article, body.protect .list, body.protect main{-webkit-user-select:none;user-select:none;-webkit-touch-callout:none}
 body.protect img{pointer-events:none}
@@ -186,7 +187,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;paddin
   <div class="wrap">
     Établi par David Elie. Ressources offertes gratuitement pour tous ceux qui apprennent l'hébreu afin de se rapprocher de Dieu.<br>
     Avec nos remerciements à l'institut Yehi-Or. <a href="https://www.helloasso.com/associations/yehi-or-institut" target="_blank" rel="noopener">S'inscrire auprès de Yehi-Or</a><br>
-    Projet gratuit et bénévole · <a href="#idees">💡 Boîte à idées · signaler une erreur</a>
+    Projet gratuit et bénévole · <strong>Partage autorisé uniquement à but non lucratif et entièrement gratuit</strong> · <a href="#idees">💡 Boîte à idées · signaler une erreur</a>
   </div>
 </footer>
 
@@ -540,8 +541,8 @@ const VOWELS = [["ַ","patah"],["ָ","qamets"],["ֵ","tséré"],["ֶ","ségol"],
 
 const COPYRIGHT = `<div class="copyright">
 <p><strong>© 2026, David Elie. Tous droits réservés.</strong></p>
-<p>Toute reproduction, représentation, modification, publication ou adaptation de tout ou partie des éléments de ce dictionnaire, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable de l'auteur.</p>
-<p>L'exploitation, la reproduction ou la diffusion de cet ouvrage à des fins commerciales est strictement interdite.</p>
+<p class="partage"><strong>Partage uniquement gratuit et à but non lucratif.</strong> Ces outils sont offerts gratuitement. Ils peuvent être partagés, par leur lien ou sous forme de fichiers tels quels, sans modification et avec la mention © David Elie, <strong>uniquement dans un but non lucratif et de façon entièrement gratuite</strong>. Toute vente, revente, mise à disposition payante ou exploitation commerciale, même partielle, est strictement interdite.</p>
+<p>En dehors de ce partage gratuit, toute reproduction, représentation, modification, publication ou adaptation de tout ou partie de ces éléments, quel que soit le moyen ou le procédé utilisé, est interdite, sauf autorisation écrite préalable de l'auteur.</p>
 <p>Toute exploitation non autorisée de l'ouvrage ou de l'un quelconque des éléments qu'il contient sera considérée comme constitutive d'une contrefaçon et poursuivie conformément aux dispositions des articles L.335-2 et suivants du Code de la Propriété Intellectuelle.</p>
 </div>`;
 const NO_COPYRIGHT = ["outil-clavier","idees"];
