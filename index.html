@@ -133,6 +133,12 @@ body.protect img{pointer-events:none}
 .word .w{font-family:var(--display);font-size:30px;color:var(--accent);direction:rtl;text-align:right;line-height:1.2}
 .word .t{font-weight:700;margin-top:2px}
 .word p{margin:4px 0 0;font-size:15px;color:var(--muted)}
+.welcome{border-left:6px solid var(--gold)}
+.welcome .eyebrow{font-size:13px;font-weight:700;text-transform:uppercase;letter-spacing:.06em;color:var(--gold)}
+.welcome h3{font-family:var(--display);font-size:21px;margin:18px 0 8px}
+.parcours{margin:0 0 14px;padding-left:22px;max-width:70ch}
+.parcours li{margin:0 0 10px}
+.parcours a{white-space:nowrap}
 @media (max-width:560px){.intro{padding:20px}}
 .feature-row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px;margin-top:14px}
 .feature-card{display:flex;flex-direction:column;gap:6px;background:var(--surface);border:1px solid var(--line);border-top:4px solid var(--gold);border-radius:12px;padding:16px 18px;text-decoration:none;color:var(--ink)}
@@ -529,6 +535,19 @@ const COPYRIGHT = `<div class="copyright">
 <p>Toute exploitation non autorisée de l'ouvrage ou de l'un quelconque des éléments qu'il contient sera considérée comme constitutive d'une contrefaçon et poursuivie conformément aux dispositions des articles L.335-2 et suivants du Code de la Propriété Intellectuelle.</p>
 </div>`;
 const NO_COPYRIGHT = ["outil-clavier","idees"];
+const WELCOME = `<section class="intro welcome" aria-labelledby="bienvenue-titre">
+  <div class="eyebrow">Mot d'accueil</div>
+  <h2 id="bienvenue-titre">Bienvenue sur Hébreu biblique libre</h2>
+  <p>Ce blog est un projet <strong>gratuit et bénévole</strong>. Son objectif : permettre à <strong>tout étudiant ou autodidacte de s'entraîner gratuitement</strong> à l'hébreu biblique, pour lire la Bible dans sa langue d'origine, mieux la comprendre et se rapprocher de Dieu à travers sa Parole.</p>
+  <p>Ce blog ne remplace pas un enseignement. Les dictionnaires, les exercices et les entraînements que vous trouverez ici sont des <strong>outils d'entraînement</strong>, pensés pour accompagner et prolonger un vrai parcours d'apprentissage, en complément des cours suivis.</p>
+  <h3>Pour un apprentissage complet, nous vous conseillons ce parcours</h3>
+  <ol class="parcours">
+    <li><strong>Commencer avec l'institut Yehi-Or.</strong> Ses cours posent des bases solides : l'alphabet, la lecture, la grammaire et les premiers textes. <a href="https://www.helloasso.com/associations/yehi-or-institut" target="_blank" rel="noopener">S'inscrire auprès de Yehi-Or</a></li>
+    <li><strong>Poursuivre avec le DU d'hébreu biblique de l'Université de Strasbourg.</strong> Proposé par la Faculté de théologie protestante, ce diplôme universitaire « Langue biblique hébreu » se suit sur place à Strasbourg ou à distance, en trois niveaux d'un an : débutant, avancé, puis confirmé. <a href="https://theopro.unistra.fr" target="_blank" rel="noopener">Découvrir la Faculté de théologie protestante</a></li>
+    <li><strong>S'entraîner ici, à chaque étape.</strong> Les exercices et les entraînements du blog reprennent ce que l'on apprend au fil de ces cursus, pour s'exercer, réviser et gagner en autonomie dans la lecture du texte.</li>
+  </ol>
+  <p>Bonne lecture, et bonne découverte de l'hébreu biblique !</p>
+</section>`;
 const INTRO = `<section class="intro" aria-labelledby="intro-titre">
   <h2 id="intro-titre">Pourquoi lire la Bible dans ses langues d'origine ?</h2>
   <p>Toute traduction fait des choix. Quand un mot hébreu porte plusieurs sens à la fois, le traducteur doit en garder un et laisser les autres de côté. Lire l'hébreu, l'araméen ou le grec, c'est retrouver ce que le texte disait avant ces choix, et entendre des nuances, des jeux de mots et des liens entre les passages que le français ne peut pas faire passer.</p>
@@ -593,7 +612,7 @@ const esc = s => s.replace(/[&<>"]/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':
 
 function listView(onlyTools, libOnly){
   const cats = ["Tout", ...new Set(ARTICLES.filter(a=>a.type!=="page").map(a=>a.cat))];
-  app.innerHTML = `${onlyTools ? "" : FEATURE}${onlyTools||libOnly ? "" : INTRO}
+  app.innerHTML = `${onlyTools||libOnly ? "" : WELCOME}${onlyTools ? "" : FEATURE}${onlyTools||libOnly ? "" : INTRO}
   <div class="searchbar">
     <label for="q">${onlyTools ? "Les outils gratuits" : libOnly ? "Bibles et dictionnaires" : "Que cherchez-vous ?"}</label>
     <input id="q" type="search" placeholder="Ex. : voyelles, clavier, binyan, alphabet…" value="${esc(query)}" autocomplete="off">
