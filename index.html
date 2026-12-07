@@ -146,6 +146,10 @@ body.protect img{pointer-events:none}
 .dl-count[hidden]{display:none}
 footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;padding:26px 0 40px}
 .empty{padding:30px;text-align:center;color:var(--muted)}
+.idea-form{display:grid;gap:14px;margin-top:18px}.idea-form label{font-weight:700;display:grid;gap:6px}.idea-form small{font-weight:400;color:var(--muted)}
+.idea-form input,.idea-form select,.idea-form textarea{font:inherit;font-size:17px;padding:10px 12px;border:2px solid var(--line);border-radius:8px;background:var(--surface);color:var(--ink);width:100%}
+.idea-form textarea{min-height:150px;resize:vertical}.idea-form .row{display:grid;grid-template-columns:repeat(auto-fit,minmax(220px,1fr));gap:14px}
+.idea-form .hp{position:absolute;left:-9999px}.idea-ok{border-left:4px solid var(--accent);background:var(--accent-soft);padding:14px 18px;border-radius:0 8px 8px 0}
 @media (max-width:480px){body{font-size:17px}.brand h1{font-size:22px}}
 @media (prefers-reduced-motion:reduce){*{transition:none!important}}
 </style>
@@ -162,6 +166,7 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;paddin
       <a href="#accueil" data-nav="accueil">Accueil</a>
       <a href="#outils" data-nav="outils">Outils</a>
       <a href="#bibliotheque" data-nav="bibliotheque">Bibles et dictionnaires</a>
+      <a href="#idees" data-nav="idees">Idées · erreurs</a>
       <a href="#a-propos" data-nav="a-propos">À propos</a>
     </nav>
   </div>
@@ -173,7 +178,8 @@ footer{border-top:1px solid var(--line);color:var(--muted);font-size:15px;paddin
 <footer>
   <div class="wrap">
     Établi par David Elie. Ressources offertes gratuitement pour tous ceux qui apprennent l'hébreu afin de se rapprocher de Dieu.<br>
-    Avec nos remerciements à l'institut Yehi-Or. <a href="https://www.helloasso.com/associations/yehi-or-institut" target="_blank" rel="noopener">S'inscrire auprès de Yehi-Or</a>
+    Avec nos remerciements à l'institut Yehi-Or. <a href="https://www.helloasso.com/associations/yehi-or-institut" target="_blank" rel="noopener">S'inscrire auprès de Yehi-Or</a><br>
+    Projet gratuit et bénévole · <a href="#idees">💡 Boîte à idées · signaler une erreur</a>
   </div>
 </footer>
 
@@ -209,22 +215,32 @@ const ARTICLES = [
 <p class="meta">Les exercices suivent la progression des cours de la méthode Yehi-Or.</p>`
 },
 {
-  id:"esaie-6", type:"outil", cat:"Outils", heb:"יְשַׁעְיָהוּ ו",
-  title:"Entraînement étude Ésaïe 6",
-  summary:"Lire, analyser et traduire Ésaïe 6 en hébreu : mot à mot, construction des phrases, cantillation, exercices et fiche de révision PDF.",
-  keywords:"ésaïe isaïe 6 vocation séraphins saint étude biblique analyse traduction cantillation entraînement révision examen",
+  id:"etudes-bibliques", type:"outil", cat:"Outils", heb:"עִיּוּן",
+  title:"Entraînements d'étude biblique : Ésaïe 6, Ésaïe 7, Cantique 7",
+  summary:"Lire, analyser et traduire un chapitre en hébreu, mot à mot : préfixes, suffixes, racines, formes verbales, dictionnaire Sander et BDB, tirages et exercices.",
+  keywords:"ésaïe isaïe 6 7 cantique des cantiques 7 emmanuel shoulamite séraphins étude biblique analyse traduction entraînement examen tirage verbes",
   body:`
-<p>Un entraînement complet sur le chapitre 6 d'Ésaïe (la vision du trône et l'envoi du prophète), verset par verset.</p>
+<p>Chaque entraînement porte sur un chapitre de la Bible hébraïque, verset par verset. Il vise une compréhension réelle du texte, sans simplification : chaque mot est décomposé en ses éléments (préfixes, article, pronoms suffixes), rattaché à son mot de base et à sa racine, et sa forme verbale est analysée.</p>
 <ul>
-<li><strong>Lire</strong> : le texte avec ou sans cantillation ; touchez un mot pour voir son sens, sa racine, sa forme et l'entrée du dictionnaire.</li>
-<li><strong>Construction et traduction</strong> : l'ordre des éléments de chaque phrase et une traduction de travail.</li>
-<li><strong>Cantillation</strong> : le rôle des accents (ponctuation et mélodie).</li>
-<li><strong>Tirage de 3 versets</strong>, <strong>exercices</strong> et <strong>questions de langue</strong> pour s'entraîner comme à un examen.</li>
-<li><strong>Cours</strong> : le rôle du Va-Yiqtol, les binyanim, les points de grammaire et les formes fléchies du chapitre.</li>
+<li><strong>Lire</strong> : le texte hébreu avec la traduction de chaque mot ; touchez un mot pour ouvrir son encart (dictionnaire de Sander, complément BDB, analyse détaillée).</li>
+<li><strong>Tirage de 3 phrases</strong> : traduisez, puis comparez avec une traduction de travail et la Louis Segond 1910.</li>
+<li><strong>Vocabulaire</strong>, <strong>Verbes</strong> (forme verbale, temps, personne, racine) et <strong>exercices à trous</strong>.</li>
+<li><strong>Cours</strong> : rappels de grammaire utiles au chapitre, et <strong>liste des mots</strong> avec leurs racines.</li>
 </ul>
-<p><a class="btn" href="entrainement-esaie-6.html">Commencer l'entraînement</a> <a class="btn ghost" href="entrainement-esaie-6.pdf" target="_blank" rel="noopener">Fiche de révision (PDF)</a></p>
+<h3><span class="he">יְשַׁעְיָהוּ ו</span> Ésaïe 6</h3>
+<p>La vision du trône et l'envoi du prophète (13 versets).</p>
+<p><a class="btn" href="entrainement-esaie-6.html">Commencer : Ésaïe 6</a></p>
 <p><span class="dl-count" data-gc="/hebreu-biblique-libre/entrainement-esaie-6.html" data-gc-label="visites" hidden></span></p>
-<p class="meta">Traductions de travail · analyse syntaxique : MACULA Hebrew (automatique), à vérifier avec une grammaire.</p>`
+<p><a class="btn ghost" href="entrainement-esaie-6.pdf" target="_blank" rel="noopener">Fiche de révision Ésaïe 6 (PDF)</a></p>
+<h3><span class="he">יְשַׁעְיָהוּ ז</span> Ésaïe 7</h3>
+<p>Achaz, la coalition d'Aram et d'Israël, et le signe de l'Emmanuel (25 versets).</p>
+<p><a class="btn" href="entrainement-esaie-7.html">Commencer : Ésaïe 7</a></p>
+<p><span class="dl-count" data-gc="/hebreu-biblique-libre/entrainement-esaie-7.html" data-gc-label="visites" hidden></span></p>
+<h3><span class="he">שִׁיר הַשִּׁירִים ז</span> Cantique des cantiques 7</h3>
+<p>L'appel à la Shoulamite, l'éloge de la bien-aimée et sa réponse (14 versets).</p>
+<p><a class="btn" href="entrainement-cantique-7.html">Commencer : Cantique des cantiques 7</a></p>
+<p><span class="dl-count" data-gc="/hebreu-biblique-libre/entrainement-cantique-7.html" data-gc-label="visites" hidden></span></p>
+<p class="meta">Racines et sens contrôlés dans le dictionnaire de Sander et Trénel, complété par le BDB. Traductions de travail, à comparer avec une grammaire et une traduction reconnue. Une erreur ? <a href="#idees">Signalez-la</a>.</p>`
 },
 {
   id:"outil-clavier", type:"outil", cat:"Outils", heb:"מִקְלֶדֶת",
@@ -321,7 +337,48 @@ const ARTICLES = [
 <p><a class="btn ghost" href="dictionnaire-hebreu-biblique-telephone.pdf" target="_blank" rel="noopener">Pour téléphone (PDF, 6 Mo)</a></p>
 <p><span class="dl-count" data-gc="telechargement/dictionnaire-hebreu-biblique.pdf,telechargement/dictionnaire-hebreu-biblique-telephone.pdf" hidden></span></p>
 <p><a href="dictionnaire-hebreu-francais.html">Présentation complète du dictionnaire</a></p>
+<div class="note">Voir aussi le <a href="#dictionnaire-sander-bdb">dictionnaire Sander et BDB</a> (2 357 entrées), le <a href="dictionnaire-racines-hebreu-biblique.pdf" target="_blank" rel="noopener">dictionnaire des racines</a> et le <a href="sander-trenel-recherche.html">Sander et Trénel complet avec recherche rapide</a>.</div>
 <p class="meta">Édition de novembre 2026.</p>`
+},
+{
+  id:"dictionnaire-sander-bdb", type:"biblio", cat:"Dictionnaires", heb:"מִלּוֹן",
+  title:"Dictionnaire d'hébreu biblique Sander et BDB (2 357 entrées)",
+  summary:"Un second dictionnaire, plus vaste : les définitions du Sander et Trénel et du BDB (Brown-Driver-Briggs) traduit en français, sens par sens. Avec un dictionnaire de 655 racines.",
+  keywords:"dictionnaire hébreu français sander trénel bdb brown driver briggs lexique racines académique pdf gratuit télécharger téléphone",
+  body:`
+<p>Un second dictionnaire d'hébreu biblique, établi par David Elie à partir de deux grands lexiques de référence : le <em>Dictionnaire hébreu-français</em> de N. P. Sander et I. Trénel (Paris, 1859) et le <em>Hebrew and English Lexicon of the Old Testament</em> de Brown, Driver et Briggs (BDB, Oxford, 1906), dont les définitions sont traduites en français. Il ne remplace pas le <a href="#dictionnaire-sander">dictionnaire de 734 entrées</a> : il le prolonge pour une étude plus approfondie.</p>
+<ul>
+<li><strong>2 357 entrées</strong> : 1 279 avec la définition du Sander (en noir), 1 962 avec le BDB (en bleu nuit, traduit en français, le mot anglais entre parenthèses).</li>
+<li><strong>Deux sens de lecture</strong> : hébreu → français (face A) et français → hébreu (face B), avec recherche par lettre ou par racine.</li>
+<li>En annexe, les <strong>formes à reconnaître</strong> : préfixes et suffixes qui se collent aux mots.</li>
+</ul>
+<p><a class="btn" href="dictionnaire-sander-bdb.pdf" target="_blank" rel="noopener">Pour ordinateur et tablette (PDF, 584 pages, 5 Mo)</a></p>
+<p><a class="btn ghost" href="dictionnaire-sander-bdb-telephone.pdf" target="_blank" rel="noopener">Pour téléphone (PDF, 7 Mo)</a></p>
+<p><span class="dl-count" data-gc="telechargement/dictionnaire-sander-bdb.pdf,telechargement/dictionnaire-sander-bdb-telephone.pdf" hidden></span></p>
+<h3>Le dictionnaire des racines</h3>
+<p><strong>655 racines</strong> classées dans l'ordre de l'alphabet hébreu, avec leur sens général, les mots qui en dérivent et la page du Sander où les trouver.</p>
+<p><a class="btn" href="dictionnaire-racines-hebreu-biblique.pdf" target="_blank" rel="noopener">Dictionnaire des racines (PDF, 40 pages)</a></p>
+<p><span class="dl-count" data-gc="telechargement/dictionnaire-racines-hebreu-biblique.pdf" hidden></span></p>
+<h3>Le Sander et Trénel complet, avec recherche rapide</h3>
+<p>Le dictionnaire original de 1859, en fac-similé : tapez une racine ou un mot hébreu, ou son sens en français, et la bonne page s'ouvre.</p>
+<p><a class="btn" href="sander-trenel-recherche.html">Ouvrir le Sander et Trénel</a></p>
+<h3>L'intérêt académique de ces deux sources</h3>
+<p>Le <strong>Sander et Trénel</strong> est le grand dictionnaire hébreu-français du XIXᵉ siècle. Chaque sens y est illustré par des versets précis, ce qui permet de voir comment un mot est réellement employé dans la Bible. Il reste l'un des rares lexiques complets de l'hébreu biblique écrits directement en français.</p>
+<p>Le <strong>BDB</strong> est depuis plus d'un siècle l'ouvrage de référence des études bibliques en langue anglaise. Il classe les mots par racine, distingue les sens selon une numérotation précise (1, 1a, 1a1…) et rapproche l'hébreu des autres langues sémitiques. Ses sens sont ici traduits intégralement, numéro par numéro, l'anglais restant visible pour pouvoir vérifier.</p>
+<p>Réunis, ils donnent à la fois la clarté du français et la rigueur d'un lexique savant : on peut contrôler un choix de traduction, suivre un mot à travers ses emplois et le rattacher à sa racine. Ces deux ouvrages sont anciens et libres de droits ; les lexiques plus récents affinent parfois leurs analyses, mais ils restent des bases d'étude solides et largement citées.</p>
+<p class="meta">Édition de décembre 2026. Une erreur dans une entrée ? <a href="#idees">Signalez-la</a>.</p>`
+},
+{
+  id:"sander-trenel", type:"biblio", cat:"Dictionnaires", heb:"סַנְדֶר",
+  title:"Sander et Trénel (1859) : le dictionnaire complet avec recherche rapide",
+  summary:"Le Dictionnaire hébreu-français de Sander et Trénel en fac-similé (PDF, 2 volumes). Tapez une racine, un mot hébreu ou son sens : la page s'ouvre.",
+  keywords:"sander trénel 1859 dictionnaire hébreu français fac-similé scan complet recherche racine page",
+  body:`
+<p>Le <em>Dictionnaire hébreu-français</em> de N. P. Sander et I. Trénel (Paris, 1859), domaine public, en fac-similé complet. Une navigation a été ajoutée sur chaque page : les 22 lettres et l'index des deux premières lettres des racines.</p>
+<p>La <strong>recherche rapide</strong> ouvre directement la bonne page : la page exacte pour un peu plus de 300 racines déjà relevées, et un intervalle de quelques pages pour les autres mots.</p>
+<p><a class="btn" href="sander-trenel-recherche.html">Ouvrir la recherche rapide</a></p>
+<p><a class="btn ghost" href="sander-trenel-1-aleph-mem.pdf" target="_blank" rel="noopener">Volume 1 : <span class="he">א</span> à <span class="he">מ</span> (20 Mo)</a> <a class="btn ghost" href="sander-trenel-2-noun-tav.pdf" target="_blank" rel="noopener">Volume 2 : <span class="he">נ</span> à <span class="he">ת</span> (16 Mo)</a></p>
+<p><span class="dl-count" data-gc="/hebreu-biblique-libre/sander-trenel-recherche.html" data-gc-label="visites" hidden></span></p>`
 },
 {
   id:"dictionnaires-ligne", type:"biblio", cat:"Dictionnaires", heb:"שָׁרָשִׁים",
@@ -434,6 +491,16 @@ const ARTICLES = [
 <div class="note">Pour taper les voyelles, le plus simple sans installation est le <a href="#outil-clavier">clavier hébreu en ligne</a> de ce site.</div>`
 },
 {
+  id:"idees", type:"page", cat:"Contact",
+  title:"Boîte à idées et signalement d'erreurs",
+  summary:"Proposez une idée ou signalez une erreur.",
+  keywords:"idée suggestion erreur signaler contact correction",
+  body:`
+<p>Ce site est un <strong>projet entièrement gratuit et bénévole</strong>. Vos retours l'aident à progresser : une idée de ressource, une amélioration, ou une erreur repérée dans un mot, une racine, une traduction ou un lien.</p>
+<p>Pour une erreur, indiquez si possible la ressource, le verset ou le mot hébreu concerné, et la correction que vous proposez (avec sa source : Sander, BDB, grammaire…). Chaque signalement est vérifié avant toute correction.</p>
+<div id="idea-zone"></div>`
+},
+{
   id:"a-propos", type:"page", cat:"À propos",
   title:"À propos de ce site",
   summary:"Pourquoi ces ressources sont gratuites.",
@@ -441,7 +508,7 @@ const ARTICLES = [
   body:`
 <p>Ce site rassemble des outils et des explications pour apprendre l'<strong>hébreu biblique</strong>. Tout est offert gratuitement, pour que chacun puisse lire les Écritures dans leur langue d'origine et se rapprocher de Dieu.</p>
 <p>Les ressources sont établies par David Elie, avec nos remerciements à l'institut Yehi-Or. Une application pour apprendre peut être mise à disposition sous réserve d'être inscrit à Yehi-Or : <a href="https://www.helloasso.com/associations/yehi-or-institut" target="_blank" rel="noopener">inscrivez-vous auprès de Yehi-Or</a>.</p>
-<p>De nouveaux outils et articles sont ajoutés au fil des études.</p>`
+<p>De nouveaux outils et articles sont ajoutés au fil des études. Ce projet est entièrement gratuit et bénévole : une idée, une erreur repérée ? <a href="#idees">Écrivez-nous</a>.</p>`
 }
 ];
 
@@ -462,7 +529,7 @@ const COPYRIGHT = `<div class="copyright">
 <p>L'exploitation, la reproduction ou la diffusion de cet ouvrage à des fins commerciales est strictement interdite.</p>
 <p>Toute exploitation non autorisée de l'ouvrage ou de l'un quelconque des éléments qu'il contient sera considérée comme constitutive d'une contrefaçon et poursuivie conformément aux dispositions des articles L.335-2 et suivants du Code de la Propriété Intellectuelle.</p>
 </div>`;
-const NO_COPYRIGHT = ["outil-clavier"];
+const NO_COPYRIGHT = ["outil-clavier","idees"];
 const INTRO = `<section class="intro" aria-labelledby="intro-titre">
   <h2 id="intro-titre">Pourquoi lire la Bible dans ses langues d'origine ?</h2>
   <p>Toute traduction fait des choix. Quand un mot hébreu porte plusieurs sens à la fois, le traducteur doit en garder un et laisser les autres de côté. Lire l'hébreu, l'araméen ou le grec, c'est retrouver ce que le texte disait avant ces choix, et entendre des nuances, des jeux de mots et des liens entre les passages que le français ne peut pas faire passer.</p>
@@ -480,10 +547,13 @@ const FEATURE = `<section class="feature" aria-label="À la une">
   <div>
     <div class="eyebrow">À la une · gratuit</div>
     <h2>Dictionnaire d'hébreu biblique</h2>
-    <p>734 entrées, de l'hébreu vers le français et du français vers l'hébreu, avec recherche par lettre ou par racine. Établi par David Elie d'après le dictionnaire de Sander et Trénel.</p>
+    <p>734 entrées, de l'hébreu vers le français et du français vers l'hébreu, avec recherche par lettre ou par racine. Établi par David Elie d'après le dictionnaire de Sander et Trénel. Nouveau : le dictionnaire <strong>Sander et BDB</strong> (2 357 entrées, BDB traduit en français), un dictionnaire de 655 racines et le Sander complet avec recherche rapide.</p>
     <div class="actions">
       <a class="btn" href="dictionnaire-hebreu-biblique.pdf" target="_blank" rel="noopener">Télécharger le dictionnaire</a>
       <a class="btn ghost" href="dictionnaire-hebreu-biblique-telephone.pdf" target="_blank" rel="noopener">Version téléphone</a>
+      <a class="btn" href="#dictionnaire-sander-bdb">Dictionnaire Sander et BDB</a>
+      <a class="btn ghost" href="dictionnaire-racines-hebreu-biblique.pdf" target="_blank" rel="noopener">Dictionnaire des racines</a>
+      <a class="btn ghost" href="sander-trenel-recherche.html">Le Sander complet</a>
       <a class="btn ghost" href="dictionnaire-hebreu-francais.html">En savoir plus</a>
     </div>
     <span class="dl-count" data-gc="telechargement/dictionnaire-hebreu-biblique.pdf,telechargement/dictionnaire-hebreu-biblique-telephone.pdf" hidden></span>
@@ -497,12 +567,11 @@ const FEATURE = `<section class="feature" aria-label="À la une">
     <span>Plus de 20 exercices, examens et mini-examens.</span>
     <span class="dl-count" data-gc="/hebreu-biblique-libre/exercices-hebreu.html" data-gc-label="visites" hidden></span>
   </a>
-  <a class="feature-card" href="entrainement-esaie-6.html">
+  <a class="feature-card" href="#etudes-bibliques">
     <span class="eyebrow">Étude biblique</span>
-    <span class="fc-heb" aria-hidden="true">יְשַׁעְיָהוּ ו</span>
-    <strong>Entraînement étude Ésaïe 6</strong>
-    <span>Lire, analyser, traduire le chapitre mot à mot.</span>
-    <span class="dl-count" data-gc="/hebreu-biblique-libre/entrainement-esaie-6.html" data-gc-label="visites" hidden></span>
+    <span class="fc-heb" aria-hidden="true">עִיּוּן</span>
+    <strong>Entraînements : Ésaïe 6, Ésaïe 7, Cantique 7</strong>
+    <span>Lire, analyser, traduire chaque chapitre mot à mot.</span>
   </a>
   <a class="feature-card" href="#schemes-binyanim">
     <span class="eyebrow">Exercices</span>
@@ -569,6 +638,7 @@ function articleView(a){
   if(document.getElementById("alpha-table")) alphaTable();
   if(document.getElementById("kb-zone")) keyboard();
   if(document.getElementById("abc-zone")) alphabetTool();
+  if(document.getElementById("idea-zone")) ideaForm();
   window.scrollTo(0,0);
 }
 function route(){
@@ -578,10 +648,45 @@ function route(){
   if(h==="accueil") return listView(false);
   if(h==="outils") return listView(true);
   if(h==="bibliotheque") return listView(false,true);
-  const a = ARTICLES.find(x=>x.id===h);
+  const a = ARTICLES.find(x=>x.id===(h==="esaie-6"?"etudes-bibliques":h));
   a ? articleView(a) : listView(false);
 }
 window.addEventListener("hashchange", route);
+// ===== BOÎTE À IDÉES =====
+function ideaForm(){
+  const z=document.getElementById("idea-zone");
+  const res=["Le site en général","Dictionnaire d'hébreu biblique (734 entrées)","Dictionnaire Sander et BDB","Dictionnaire des racines","Sander et Trénel complet","Exercices d'hébreu biblique","Entraînement Ésaïe 6","Entraînement Ésaïe 7","Entraînement Cantique 7","Bibles (PDF)","Fiche des schèmes (binyanim)","Clavier hébreu","Autre"];
+  z.innerHTML=`<form class="idea-form" id="idea-f" novalidate>
+  <div class="row"><label>Votre message concerne
+    <select name="type" required><option value="Idée">Une idée, une suggestion</option><option value="Erreur">Une erreur constatée</option><option value="Autre">Autre chose</option></select></label>
+  <label>Ressource concernée
+    <select name="ressource">${res.map(r=>`<option>${esc(r)}</option>`).join("")}</select></label></div>
+  <label>Verset, mot ou page (facultatif) <small>Ex. : Ésaïe 7,14, le mot עַלְמָה</small><input name="ou" type="text" maxlength="200"></label>
+  <label>Votre message <small>Au moins 15 caractères</small><textarea name="message" required minlength="15" maxlength="5000"></textarea></label>
+  <div class="row"><label>Votre nom (facultatif)<input name="nom" type="text" maxlength="100" autocomplete="name"></label>
+  <label>Votre e-mail, pour une réponse (facultatif)<input name="email" type="email" maxlength="150" autocomplete="email"></label></div>
+  <input class="hp" type="text" name="_honey" tabindex="-1" autocomplete="off" aria-hidden="true">
+  <p class="meta">Votre message est transmis par e-mail à l'auteur du site. Votre adresse n'est utilisée que pour vous répondre et n'est jamais publiée.</p>
+  <p><button class="btn" type="submit">Envoyer</button></p>
+  <p class="status" id="idea-st" aria-live="polite"></p></form>`;
+  const f=document.getElementById("idea-f"),st=document.getElementById("idea-st");
+  f.addEventListener("submit",async e=>{
+    e.preventDefault();
+    const d=Object.fromEntries(new FormData(f).entries());
+    if(d._honey) return;
+    if((d.message||"").trim().length<15){st.textContent="Merci d'écrire un message d'au moins 15 caractères.";return;}
+    if(d.email && !/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(d.email)){st.textContent="L'adresse e-mail ne semble pas valide.";return;}
+    const b=f.querySelector("button");b.disabled=true;st.textContent="Envoi en cours…";
+    try{
+      const r=await fetch("https://formsubmit.co/ajax/frere.david.elie@gmail.com",{method:"POST",headers:{"Content-Type":"application/json","Accept":"application/json"},
+        body:JSON.stringify({_subject:"[Hébreu biblique libre] "+d.type+" – "+d.ressource,_template:"table",_captcha:"false",Type:d.type,Ressource:d.ressource,Endroit:d.ou||"",Message:d.message,Nom:d.nom||"",email:d.email||"",Page:location.href})});
+      const j=await r.json().catch(()=>({}));
+      if(!r.ok || String(j.success)==="false") throw new Error(j.message||"envoi");
+      z.innerHTML=`<div class="idea-ok"><strong>Merci, votre message a bien été envoyé.</strong><br>Il sera lu et, s'il s'agit d'une erreur, vérifié avant correction.</div>`;
+    }catch(err){b.disabled=false;st.textContent="L'envoi n'a pas abouti. Réessayez dans quelques minutes.";}
+  });
+}
+
 
 // ===== OUTILS =====
 function alphaTable(){
